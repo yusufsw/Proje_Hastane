@@ -1,0 +1,13 @@
+﻿# Visual Studio build klasörleri
+.vs/
+bin/
+obj/
+
+# Visual Studio kullanıcı dosyaları
+*.user
+*.suo
+*.vsp
+*.vspscc
+
+# Local sensitive config
+connections.config
